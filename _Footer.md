@@ -1,1 +1,1 @@
-"Starkfield News" official wiki - hosted by GitHub
+"Starkfield News" official wiki - hosted on GitHub
