@@ -1,0 +1,1 @@
+We are students from Aliso Niguel High School in Mr. Weinstein's English III Class. This is a project about the novel Ethan Frome. We wanted to 
